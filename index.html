@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>LifeDrop</title><meta name="claude:search" content="LifeDrop is a blood donor website where people register, find donors by blood group and place, and check hospital blood stock. It also has a blood compatibility checker, a donation eligibility check and a WhatsApp emergency request. Light design with deep red highlights."><style>:root{--red:#c4142d;--green:#14804a;--grey:#f3f4f6;--line:#dde0e4}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#fff;color:#1c1f24}
+nav{display:flex;flex-wrap:wrap;gap:4px;padding:12px 16px;border-bottom:4px solid var(--red);position:sticky;top:0;background:#fff}
+nav b{color:var(--red);font-size:1.25rem;margin-right:auto}
+nav a{color:inherit;text-decoration:none;padding:6px 10px;border-radius:6px}nav a.on{background:var(--red);color:#fff}
+main{max-width:1000px;margin:auto;padding:24px 16px}section{display:none}section.on{display:block}
+form{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));background:var(--grey);padding:16px;border-radius:10px}
+label{display:grid;gap:4px;font-weight:600;font-size:.9rem}label.check{display:flex;gap:8px;align-items:start}
+input,select{font:inherit;padding:10px;border:1px solid var(--line);border-radius:6px;width:100%}
+input[type=checkbox],input[type=radio]{width:auto}
+button,.btn{font:inherit;font-weight:600;background:var(--red);color:#fff;border:0;border-radius:6px;padding:10px 16px;cursor:pointer;text-decoration:none;text-align:center}
+.green{background:var(--green)}.wide{grid-column:1/-1}
+.cards{display:grid;gap:14px;margin-top:18px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{border:1px solid var(--line);border-radius:12px;padding:16px}.card h3{margin:0}
+.group{float:right;color:var(--red);font-size:1.8rem;font-weight:800}
+.yes{color:var(--green);font-weight:700}.no{color:var(--red);font-weight:700}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+#msg{position:fixed;bottom:16px;left:16px;right:16px;margin:auto;max-width:480px;background:#1c1f24;color:#fff;padding:12px;border-radius:8px;text-align:center}
+#msg:empty{display:none}
+:root{color-scheme:light;padding-bottom:env(safe-area-inset-bottom,0px)}nav{top:env(safe-area-inset-top,0px)}.hero{display:flex;gap:20px;align-items:center;background:linear-gradient(135deg,#c4142d,#8f0a1f);color:#fff;border-radius:20px;padding:28px 24px;margin-bottom:24px}.hero svg{width:64px;flex:none;fill:#fff}.hero h1{margin:0;line-height:1.2}.hero p{margin:8px 0 16px}.hero a{display:inline-block;background:#fff;color:#c4142d;font-weight:700;padding:10px 20px;border-radius:99px;text-decoration:none}
+section h1{color:#c4142d}form{border-top:4px solid #c4142d;box-shadow:0 8px 24px #c4142d14}input,select{background:#fff}input:focus,select:focus{outline:3px solid #c4142d40;border-color:#c4142d}
+button,.btn,nav a{border-radius:99px}button:hover,.btn:hover{filter:brightness(1.12)}nav a:hover:not(.on){background:#fde8eb}
+.card{border-top:5px solid #c4142d;background:linear-gradient(#fff5f6,#fff 70px);box-shadow:0 4px 16px #0000000f}.group{background:#c4142d;color:#fff;font-size:1.2rem;padding:8px 12px;border-radius:50% 50% 50% 4px}
+.card p.yes,.card p.no{display:inline-block;padding:2px 12px;border-radius:99px;background:#e3f4ea}.card p.no{background:#fde8eb}
+
+:root{--red:#a80f2a;--ink:#221316;--soft:#fbf4f4}
+body{font-family:"Public Sans",system-ui,sans-serif;color:var(--ink);background:var(--soft)}
+h1,h2,h3,nav b{font-family:"Fraunces",Georgia,serif;letter-spacing:-.01em}
+nav{border-bottom:1px solid #eadcde;z-index:5;align-items:center}
+.hero{background:#5c0718;border-radius:16px;padding:44px 28px}.hero h1{font-size:clamp(2rem,7vw,3.4rem)}
+.stats{display:flex;flex-wrap:wrap;gap:12px 40px;margin:0 0 28px}.stats b{display:block;font:700 2rem "Fraunces",Georgia,serif;color:var(--red)}
+form,.card,details{background:#fff;border:1px solid #eadcde;box-shadow:none}form{border-radius:12px}.card{border-top:4px solid var(--red)}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}.chips span{padding:14px 0;text-align:center;border-radius:10px;border:1px solid #eadcde;background:#fff;color:#8a7b7e;font-weight:700}.chips span.hit{background:var(--red);color:#fff;border-color:var(--red)}
+details{padding:12px 16px;border-radius:10px;margin-bottom:8px}summary{font-weight:700;cursor:pointer}
+</style><link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet"></head><body>
+<nav><b>🩸 LifeDrop</b>
+<a href="#register">Registration</a><a href="#donors">Find Donors</a><a href="#update">Update Availability</a><a href="#hospitals">Hospital Stock</a><a href="#match">Compatibility</a><a href="#eligible">Can I Donate?</a><a href="#emergency">Emergency Request</a></nav>
+<main>
+<section id="register"><div class="hero"><svg viewBox="0 0 24 32" aria-hidden="true"><path d="M12 1C12 1 2 14 2 21a10 10 0 0 0 20 0C22 14 12 1 12 1Z"/></svg><div><h1>Give blood, save a life</h1><p>Register as a donor, or find one near you.</p><a href="#donors">Find donors</a></div></div><div class="stats"><div><b id="sDonors">0</b>registered donors</div><div><b id="sReady">0</b>available now</div><div><b id="sStock">0</b>verified stock listings</div></div><h2>Donor registration</h2>
+<form id="regForm"><label>Full name<input name="name" required ></label><label>Age<input name="age" required type="number" min="18" max="65"></label><label>Blood group<select name="blood" class="groups" required><option value="">Choose</option></select></label><label>State<input name="state" required ></label><label>City<input name="city" required ></label>
+<label>Mobile number<input name="mobile" required type="tel" pattern="[6-9][0-9]{9}"></label><label>User type<select name="type"><option>Donor</option><option>Blood Recipient</option></select></label>
+<label class="check wide"><input type="checkbox" required>I agree that my details are saved, and if I am a donor, that people may call or WhatsApp me.</label>
